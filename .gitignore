@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.venv/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Cloudflare local state
+.wrangler/
+
+# Local user data (never commit voices, generated audio, temp files)
+data/
+models/
+*.log
+
+# Environment / secrets
+.env
+.env.local
+
+# Local test samples and leftovers (personal audio / duplicates, keep out of the repo)
+/Energetic_Boy.mp3
+/20220429_223259.m4a
+/ref_image.png
+/audio-chatterbox_tts_multilingual.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

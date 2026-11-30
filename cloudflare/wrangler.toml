@@ -1,0 +1,32 @@
+name = "vocalix"
+main = "src/index.ts"
+compatibility_date = "2026-11-26"
+
+# Use Cloudflare's free workers.dev subdomain instead of a custom domain.
+workers_dev = true
+
+# Serve the built React app from the same Worker.
+# run_worker_first keeps /api/* under Worker control.
+[assets]
+directory = "../frontend/dist"
+binding = "ASSETS"
+run_worker_first = true
+
+[[kv_namespaces]]
+binding = "TRIAL_KV"
+id = "0eadd5a6c46f4d18b5050a2c746370de"
+
+[vars]
+VOCALIX_WORKSPACE = "llm-ebavhzmnq3ak0qxo"
+VOCALIX_REGION = "cn-beijing"
+VOCALIX_TTS_MODEL = "qwen-audio-3.1-tts-plus"
+VOCALIX_VOICE_PREFIX = "vocalix"
+TRIAL_CHARS = 100
+DAILY_LIMIT = 100
+TRIAL_TTL_DAYS = 30
+
+# Secrets (set with `wrangler secret put ...`, never put values here):
+#   DASHSCOPE_API_KEY
+#   TURNSTILE_SECRET
+# Optional public value (can stay in vars if you prefer):
+#   TURNSTILE_SITE_KEY

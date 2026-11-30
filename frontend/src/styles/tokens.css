@@ -1,0 +1,59 @@
+/* Vocalix design tokens — single source of truth for the alchemy UI. */
+:root {
+  /* Palette (AGENTS.md §6, verified against references/ui-reference.png) */
+  --bg: #171622;
+  --bg-deep: #12111c;
+  --header: #1c1a28;
+  --panel: #211e2f;
+  --panel-raised: #262236;
+  --card: #30283e;
+  --border: #51465e;
+  --border-soft: #3a3148;
+
+  --gold: #c6b083;
+  --gold-bright: #e0cda2;
+  --text: #ede4f5;
+  --text-dim: #b3a8c6;
+  --text-faint: #7d7392;
+
+  --green: #82e6b9;
+  --crystal: #b186fa;
+  --dream: #b998fa;
+  --calm: #8cbefa;
+  --joy: #efb492;
+  --danger: #e88b8b;
+
+  /* Typography — all fonts are local, no CDN (AGENTS.md §6) */
+  --font-serif: "Noto Serif SC", Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+  --font-sans: "Noto Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --size-display: clamp(22px, 2.1vw, 30px);
+  --size-title: 18px;
+  --size-body: 14px;
+  --size-small: 12px;
+  --size-label: 11px;
+
+  /* Layout */
+  --app-max: 1440px;
+  --app-min: 1100px;
+  --gutter: 24px;
+  --panel-pad: 20px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+
+  /* Effects */
+  --glow-gold: 0 0 18px rgba(198, 176, 131, 0.18);
+  --glow-green: 0 0 32px rgba(130, 230, 185, 0.28);
+  --glow-crystal: 0 0 40px rgba(177, 134, 250, 0.35);
+  --shadow-panel: 0 18px 48px rgba(0, 0, 0, 0.32);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 520ms;
+
+  color-scheme: dark;
+}
